@@ -30,7 +30,7 @@ python = ">=3.11,<3.13"
 kserve-predictive-server = "*"
 # >=1.21.0 required for opset 21 support used by onnxruntime >=1.20.0
 onnx = ">=1.21.0"
-onnxruntime = {version = "==1.25.0", optional = true}
+onnxruntime = {version = "==1.32.0", optional = true}
 onnxruntime-gpu = {version = "==1.25.0", optional = true}
 
 [tool.poetry.extras]
@@ -39,7 +39,7 @@ cuda = ["onnxruntime-gpu"]
 
 [tool.poetry.group.dev.dependencies]
 kserve-predictive-server = {path = "../..", develop = true}
-onnxruntime = "==1.25.0"
+onnxruntime = "==1.32.0"
 
 [build-system]
 requires = ["poetry-core"]
